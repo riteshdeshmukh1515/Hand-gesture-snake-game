@@ -92,9 +92,7 @@ hand-gesture-snake-game/
 ├── README.md
 ├── LICENSE
 ├── .gitignore
-│
-└── assets/
-    └── screenshots/
+
 ```
 
 ---
@@ -253,10 +251,16 @@ Continuous gameplay updates using Pygame clock.
 
 # 📸 Screenshots
 
-Add screenshots inside:
 
-```text id="u9mcmq"
-assets/screenshots/
+
+<img width="1294" height="786" alt="Screenshot 2026-05-30 232044" src="https://github.com/user-attachments/assets/5a0adbec-c1f6-4d1b-b85c-007aa26438b8" />
+
+
+<img width="1305" height="793" alt="Screenshot 2026-05-30 232009" src="https://github.com/user-attachments/assets/a7ed89f9-cebb-46e6-9f73-f0ce49769378" />
+
+
+
+
 ```
 
 Example screenshots:
@@ -353,6 +357,8 @@ This project is licensed under the MIT License.
 ---
 
 # 👨‍💻 Author
+
+Ritesh Deshmukh
 
 Developed using Python, OpenCV, MediaPipe, and Pygame for AI-powered gesture-controlled gaming.
 
