@@ -261,7 +261,6 @@ Continuous gameplay updates using Pygame clock.
 
 
 
-```
 
 Example screenshots:
 
